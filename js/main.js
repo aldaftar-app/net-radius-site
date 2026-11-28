@@ -186,6 +186,20 @@
     show();
   }
 
+  /* ---------- فيلم القناة: يوتيوب لا يُطلب إلا بالضغط (لا ثقل على الصفحة ولا كوكيز قبل ذلك) ---------- */
+  const screen = $('#adScreen'), playBtn = screen && $('.screen-play', screen);
+  if (playBtn) playBtn.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube-nocookie.com/embed/' + playBtn.dataset.video + '?autoplay=1&rel=0&playsinline=1&hl=ar&cc_lang_pref=ar';
+    f.title = 'فيلم نت راديوس';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    screen.classList.add('playing');
+    playBtn.replaceWith(f);
+    f.focus();
+  });
+
   /* ---------- الظهور مع السكرول ---------- */
   const items = document.querySelectorAll('.reveal');
   if (reduced || !('IntersectionObserver' in window)) items.forEach((el) => el.classList.add('in'));
