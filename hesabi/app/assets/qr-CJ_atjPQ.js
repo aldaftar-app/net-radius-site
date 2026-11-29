@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-hePW80VL.js";import{t}from"./browser-SVqs8N5c.js";var n=e(t(),1);function r(e){let t=n.create(e,{errorCorrectionLevel:`M`}),r=t.modules.size,i=t.modules.data,a=``;for(let e=0;e<r;e++)for(let t=0;t<r;t++)i[e*r+t]&&(a+=`M${t},${e}h1v1h-1z`);return{size:r,d:a}}export{r as t};

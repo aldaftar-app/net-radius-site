@@ -1,0 +1,1 @@
+import{v as e}from"./ui-DObI9xv2.js";var t=e(),n=(0,t.createContext)(null),r=()=>(0,t.useContext)(n),i=e=>e.role===`owner`||e.role===`admin`,a=e=>e.role!==`viewer`;export{r as i,a as n,i as r,n as t};
